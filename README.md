@@ -101,7 +101,10 @@ Crée un fichier `.env` à la racine :
 ```env
 GROQ_API_KEY=ta_clé_groq_ici
 ```
-ajouter la clé dans app>two.tsx  tout au debut de la page 
+ajouter la cleé dans claude.ts au tout debut du fichier 
+├── services/
+│   └── claude.ts            
+
 ### Lancer l'application
 
 ```bash
